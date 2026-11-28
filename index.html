@@ -1,0 +1,1516 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Microsoft – India</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #262626;
+    background: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+.btn-ms {
+    background: #0067b8;
+    color: white;
+    padding: 11px 23px;
+    font-weight: 600;
+    border-radius: 0;
+    border: none;
+}
+
+.btn-ms:hover {
+    background: #005a9e;
+    color: white;
+}
+
+.link-ms {
+    color: #0067b8;
+    font-weight: 600;
+}
+
+.link-ms:hover {
+    text-decoration: underline;
+}
+
+
+.ms-logo {
+    
+    width: 22px;
+    height: 34px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.navbar {
+    background: white;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-nav .nav-link {
+    color: #262626;
+    font-size: 13px;
+    padding: 10px 12px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    text-decoration: underline;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 14px;
+}
+
+.nav-icons a:hover {
+    text-decoration: underline;
+}
+
+
+.hero-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section .carousel-item {
+    position: relative;
+    height: 480px;
+    background: #e8edf5;
+}
+
+.hero-section .carousel-item img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    width: 37%;
+    padding: 30px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 6%;
+}
+
+
+.quick-links {
+    padding: 45px 10px;
+    background: white;
+}
+
+.quick-link-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 15px;
+}
+
+.quick-link-item i {
+    font-size: 40px;
+    color: #004578;
+}
+
+.quick-link-item a {
+    color: #24436c;
+    font-size: 22px;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 2px;
+}
+
+.quick-link-item a:hover {
+    color: #0067b8;
+}
+
+
+.products-section {
+    padding: 45px 0;
+}
+
+.product-card {
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.18);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.product-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.product-card .card-body a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 10px 15px;
+    background: #0078d4;
+    color: white;
+    border-radius: 5px;
+}
+
+
+.surface-section {
+    padding: 45px 0;
+}
+
+.surface-box {
+    background: #f2f2f2;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.surface-box img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.surface-content {
+    padding: 45px;
+}
+
+.surface-content h2 {
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.surface-content p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+.business-section {
+    background: #dceff8;
+    padding: 30px 0 45px;
+}
+
+.business-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #171717;
+    margin-bottom: 25px;
+}
+
+.business-section .row {
+    align-items: stretch;
+}
+
+.business-section .row > div {
+    display: flex;
+}
+
+.business-card {
+    background: white;
+    border-radius: 30px;
+    padding: 12px;
+    width: 100%;
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.business-card:hover {
+    transform: translateY(-3px);
+}
+
+
+.business-card img {
+    width: 100%;
+    height: 180px;
+    min-height: 180px;
+    object-fit: cover;
+    border-radius: 23px;
+    background: #f1f1f1;
+}
+
+.business-content {
+    padding: 25px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.business-content h3 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #080808;
+    line-height: 1.4;
+    min-height: 59px;
+    margin-bottom: 18px;
+}
+
+.business-content p {
+    font-size: 17px;
+    font-weight: 400;
+    color: #171717;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.business-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 52px;
+    background: #0078d4;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: auto;
+    transition: 0.3s;
+}
+
+.business-btn:hover {
+    background: #005a9e;
+    color: white;
+}
+
+.edge-banner {
+    margin: 50px auto;
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.edge-banner img {
+    width: 55%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.edge-content {
+    padding: 40px;
+}
+
+.edge-content h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.social-section {
+    padding: 30px 0;
+    
+}
+
+.social-section span {
+    margin-right: 20px;
+    font-size: 16px;
+    
+}
+
+.social-section a {
+    font-size: 22px;
+    margin-right: 15px;
+    color: #333;
+}
+
+.social-section a:hover {
+    color: #0067b8;
+}
+
+
+
+
+.footer {
+    background: #f2f2f2;
+    padding: 40px 0 20px;
+    color: #616161;
+}
+
+.footer h6 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 14px;
+    font-size: 12px;
+}
+
+.footer ul li a {
+    color: #616161;
+}
+
+.footer ul li a:hover {
+    text-decoration: underline;
+    color: #262626;
+}
+
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.footer-left,
+.footer-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-bottom a {
+    color: #616161;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+
+
+.back-top {
+    position: fixed;
+    bottom: 145px;
+    right: 12px;
+    background: black;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 1001;
+    transition: 0.3s;
+}
+
+.back-top i {
+    margin-left: 8px;
+    font-size: 22px;
+}
+
+.back-top:hover {
+    background: #333;
+    color: white;
+}
+.chat-support {
+    position: fixed;
+    bottom: 10px;
+    right: 12px;
+    width: 200px;
+    height: 80px;
+    background: #0078d4;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.chat-support:hover {
+    background: #0067b8;
+    color: white;
+}
+
+.chat-avatar {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.chat-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.chat-icon {
+    position: absolute;
+    top: -7px;
+    right: -13px;
+    width: 32px;
+    height: 32px;
+    background: white;
+    color: #0078d4;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-text h5 {
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+
+@media(max-width: 767px) {
+
+    .top-banner {
+        font-size: 12px;
+    }
+
+    .hero-section .carousel-item {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-section .carousel-item img {
+        height: 260px;
+    }
+
+    .hero-content {
+        position: static;
+        transform: none;
+        width: 100%;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .surface-box img {
+        height: 260px;
+    }
+
+    .surface-content {
+        padding: 25px;
+    }
+
+    .surface-content h2 {
+        font-size: 27px;
+    }
+
+    .edge-banner {
+        display: block;
+    }
+
+    .edge-banner img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .edge-content {
+        padding: 25px;
+    }
+
+    .footer-bottom {
+        display: block;
+    }
+
+    .footer-left,
+    .footer-right {
+        margin-top: 15px;
+        gap: 12px;
+    }
+
+    .chat-support {
+        width: 220px;
+        height: 90px;
+        gap: 15px;
+    }
+
+    .chat-avatar {
+        width: 55px;
+        height: 55px;
+    }
+
+    .chat-text h5 {
+        font-size: 17px;
+    }
+
+    .back-top {
+        bottom: 115px;
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+
+}
+
+
+
+</style>
+</head>
+
+
+<body id="top">
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top border-bottom">
+
+<div class="container-fluid px-lg-5">
+
+<a class="navbar-brand" href="#top">
+
+<div class="ms-logo">
+<img src="111.webp" alt="logo">
+</div>
+
+Microsoft
+
+</a>
+
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#mainNavbar"
+aria-controls="mainNavbar"
+aria-expanded="false"
+aria-label="Toggle navigation">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+<div class="collapse navbar-collapse" id="mainNavbar">
+
+<ul class="navbar-nav me-auto ms-lg-4">
+
+<li class="nav-item">
+<a class="nav-link" href="#products">Microsoft 365</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#business">Azure</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#products">Copilot</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#products">Windows</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#surface">Surface</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#xbox">XBOX</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#footer">Support</a>
+</li>
+
+</ul>
+
+
+<div class="nav-icons">
+
+<a href="#products">All Microsoft</a>
+
+<a href="#products" aria-label="Search">
+<i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+<a href="#products" aria-label="Cart">
+<i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+<a href="#footer" aria-label="Account">
+<i class="fa-regular fa-user"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero-section" id="copilot">
+
+<div id="mainCarousel" class="carousel slide"
+data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+
+<button type="button"
+data-bs-target="#mainCarousel"
+data-bs-slide-to="0"
+class="active"
+aria-current="true"
+aria-label="Slide 1"></button>
+
+<button type="button"
+data-bs-target="#mainCarousel"
+data-bs-slide-to="1"
+aria-label="Slide 2"></button>
+
+</div>
+
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+
+<img src="1.png"
+alt="Microsoft 365">
+
+</div>
+
+
+<div class="carousel-item">
+
+<img src="2.png"
+alt="Microsoft Surface">
+
+</div>
+
+</div>
+
+
+<button class="carousel-control-prev"
+type="button"
+data-bs-target="#mainCarousel"
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+<span class="visually-hidden">Previous</span>
+
+</button>
+
+
+<button class="carousel-control-next"
+type="button"
+data-bs-target="#mainCarousel"
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+<span class="visually-hidden">Next</span>
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<section class="quick-links">
+
+<div class="container">
+
+<div class="row justify-content-center text-center">
+
+<div class="col-6 col-md-3 quick-link-item">
+
+<i class="fa-solid fa-gift"></i>
+
+<a href="#products">Shop Microsoft 365</a>
+
+</div>
+
+
+<div class="col-6 col-md-3 quick-link-item">
+
+<i class="fa-solid fa-gamepad"></i>
+
+<a href="#xbox">Shop XBOX</a>
+
+</div>
+
+
+<div class="col-6 col-md-3 quick-link-item">
+
+<i class="fa-brands fa-windows"></i>
+
+<a href="#products">Get Windows 11</a>
+
+</div>
+
+
+<div class="col-6 col-md-3 quick-link-item">
+
+<i class="fa-solid fa-laptop"></i>
+
+<a href="#surface">Shop Surface</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="products-section" id="products">
+
+<div class="container">
+
+<div class="row g-4" id="xbox">
+
+
+<!-- CARD 1 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="card product-card">
+
+<img src="14.avif"
+alt="Microsoft OneDrive">
+
+<div class="card-body">
+
+<h4>Microsoft OneDrive</h4>
+
+<p>
+Save your files and photos to OneDrive
+and access them from any device, anywhere.
+</p>
+
+<a href="">
+Learn more
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="card product-card">
+
+<img src="15.avif"
+alt="Xbox Game Pass">
+
+<div class="card-body">
+
+<h4>Xbox Game Pass</h4>
+
+<p>
+Discover hundreds of high-quality games
+and enjoy gaming with friends.
+</p>
+
+<a href="">
+Join now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="card product-card">
+
+<img src="16.avif"
+alt="Xbox Series X">
+
+<div class="card-body">
+
+<h4>Xbox Series X</h4>
+
+<p>
+The fastest, most powerful Xbox ever.
+Experience next-generation gaming.
+</p>
+
+<a href="">
+Shop Xbox Series X
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 4 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="card product-card">
+
+<img src="17.avif"
+alt="Xbox Series S">
+
+<div class="card-body">
+
+<h4>Xbox Series S</h4>
+
+<p>
+Next-generation performance in a compact
+gaming console.
+</p>
+
+<a href="">
+Shop Xbox Series S
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="surface-section" id="surface">
+
+<div class="container">
+
+<div class="surface-box">
+
+<div class="row align-items-center g-0">
+
+<div class="col-lg-6">
+
+<img src="8.avif"
+alt="Windows 11">
+
+</div>
+
+
+<div class="col-lg-6">
+
+<div class="surface-content">
+
+<h2>Designed for life today – and tomorrow</h2>
+
+<p class="mt-3">
+
+The next generation of games. Your goals.
+Friends and family. Windows 11 was made
+to bring you closer to everything you love.
+
+</p>
+
+<a href=""
+class="btn btn-ms mt-3">
+
+See if your PC is ready
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="business-section" id="business">
+
+<div class="container-fluid px-4 px-lg-5">
+
+<h2 class="business-title">For business</h2>
+
+<div class="row g-4">
+
+
+<!-- BUSINESS CARD 1 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="business-card">
+
+<img src="10.avif"
+alt="Surface for Business">
+
+<div class="business-content">
+
+<h3>New Surface for Business PCs are here</h3>
+
+<p>
+Fast performance for demanding apps,
+all-day battery life and built-in
+security – powered by Intel® Core™
+Ultra Series 3 processors.*
+</p>
+
+<a href=""
+class="business-btn">
+
+Learn more
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BUSINESS CARD 2 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="business-card">
+
+<img src="11.avif"
+alt="Microsoft Copilot">
+
+<div class="business-content">
+
+<h3>Microsoft Copilot</h3>
+
+<p>
+Save time and focus on the things
+that matter most with AI in
+Microsoft 365 for business.
+</p>
+
+<a href=""
+class="business-btn">
+
+Learn more
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BUSINESS CARD 3 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="business-card">
+
+<img src="12.avif"
+alt="Azure innovation">
+
+<div class="business-content">
+
+<h3>Limitless innovation</h3>
+
+<p>
+Design, fuel and operationalise
+systems that learn and adapt –
+with Azure.
+</p>
+
+<a href=""
+class="business-btn">
+
+Get started with Azure
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BUSINESS CARD 4 -->
+
+<div class="col-12 col-sm-6 col-lg-3">
+
+<div class="business-card">
+
+<img src="13.avif"
+alt="Microsoft Teams">
+
+<div class="business-content">
+
+<h3>Get Microsoft Teams for your business</h3>
+
+<p>
+Online meetings, chat, real-time
+collaboration, and shared cloud
+storage – all in one place.
+</p>
+
+<a href=""
+class="business-btn">
+
+Find the right plan for your business
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="surface-section" id="sustainability">
+
+<div class="container">
+
+<div class="surface-box">
+
+<div class="row align-items-center g-0">
+
+<div class="col-lg-6">
+
+<img src="9.avif"
+alt="Microsoft sustainability">
+
+</div>
+
+
+<div class="col-lg-6">
+
+<div class="surface-content">
+
+<h2>Less plastic, more planet</h2>
+
+<p class="mt-3">
+
+From phasing out single-use plastics to
+monitoring our climate, discover how
+Microsoft is helping protect and support
+the planet.
+
+</p>
+
+<a href=""
+class="btn btn-ms mt-3">
+
+Learn more
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="social-section">
+
+<div class="container">
+
+<div class="d-flex align-items-center flex-wrap">
+
+<span>Follow Microsoft</span>
+
+<a href="https://www.facebook.com/MicrosoftIndia"
+aria-label="Facebook">
+
+<i class="fa-brands fa-facebook"></i>
+
+</a>
+
+<a href="https://www.instagram.com/microsoft/"
+aria-label="Instagram">
+
+<i class="fa-brands fa-instagram"></i>
+
+</a>
+
+<a href="https://www.youtube.com/microsoft"
+aria-label="YouTube">
+
+<i class="fa-brands fa-youtube"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<a href="#top" class="back-top">
+
+Back to top
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</a>
+
+
+
+<a href="mailto:support@microsoft.com" class="chat-support">
+
+<div class="chat-avatar">
+
+<img src="100.jpg"
+alt="Customer support">
+
+<span class="chat-icon">
+
+<i class="fa-solid fa-comment-dots"></i>
+
+</span>
+
+</div>
+
+
+<div class="chat-text">
+
+<h5>Need help?</h5>
+
+<h5>Let's chat</h5>
+
+</div>
+
+</a>
+
+
+<!-- FOOTER -->
+
+<footer class="footer" id="footer">
+
+<div class="container">
+
+<div class="row g-4">
+
+
+<!-- FOOTER 1 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>What's new</h6>
+
+<ul>
+
+<li><a href="#products">Microsoft 365</a></li>
+
+<li><a href="#surface">Surface Pro</a></li>
+
+<li><a href="#surface">Surface Laptop</a></li>
+
+<li><a href="#xbox">Xbox</a></li>
+
+<li><a href="#products">Microsoft Copilot</a></li>
+
+<li><a href="#products">Windows 11 apps</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- FOOTER 2 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>Microsoft Store</h6>
+
+<ul>
+
+<li><a href="#products">Account profile</a></li>
+
+<li><a href="#products">Download Center</a></li>
+
+<li><a href="#products">Microsoft Store Support</a></li>
+
+<li><a href="#products">Returns</a></li>
+
+<li><a href="#products">Order tracking</a></li>
+
+<li><a href="#products">Store locations</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- FOOTER 3 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>Education</h6>
+
+<ul>
+
+<li><a href="#business">Microsoft in education</a></li>
+
+<li><a href="#business">Devices for education</a></li>
+
+<li><a href="#business">Microsoft Teams for Education</a></li>
+
+<li><a href="#business">Microsoft 365 Education</a></li>
+
+<li><a href="#business">Office Education</a></li>
+
+<li><a href="#business">Educator training</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- FOOTER 4 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>Business</h6>
+
+<ul>
+
+<li><a href="#business">Microsoft Cloud</a></li>
+
+<li><a href="#business">Microsoft Security</a></li>
+
+<li><a href="#business">Azure</a></li>
+
+<li><a href="#business">Dynamics 365</a></li>
+
+<li><a href="#business">Microsoft 365</a></li>
+
+<li><a href="#business">Microsoft Advertising</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- FOOTER 5 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>Developer & IT</h6>
+
+<ul>
+
+<li><a href="#business">Microsoft Developer</a></li>
+
+<li><a href="#business">Microsoft Learn</a></li>
+
+<li><a href="#business">Tech Community</a></li>
+
+<li><a href="#business">Azure Marketplace</a></li>
+
+<li><a href="#business">Visual Studio</a></li>
+
+<li><a href="#business">Documentation</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- FOOTER 6 -->
+
+<div class="col-6 col-md-4 col-lg-2">
+
+<h6>Company</h6>
+
+<ul>
+
+<li><a href="#footer">Careers</a></li>
+
+<li><a href="#footer">About Microsoft</a></li>
+
+<li><a href="#footer">Company news</a></li>
+
+<li><a href="#footer">Privacy at Microsoft</a></li>
+
+<li><a href="#footer">Investors</a></li>
+
+<li><a href="#footer">Sustainability</a></li>
+
+</ul>
+
+</div>
+
+
+</div>
+
+
+<hr class="mt-4">
+
+
+<!-- FOOTER BOTTOM -->
+
+<div class="footer-bottom">
+
+
+<div class="footer-left">
+
+<a href="#footer">
+
+<i class="fa-solid fa-globe"></i>
+English (India)
+
+</a>
+
+<a href="#footer">Your Privacy Choices</a>
+
+<a href="#footer">Consumer Health Privacy</a>
+
+</div>
+
+
+<div class="footer-right">
+
+<a href="#footer">Contact Microsoft</a>
+
+<a href="#footer">Privacy</a>
+
+<a href="#footer">Terms of use</a>
+
+<a href="#footer">Trademarks</a>
+
+<a href="#footer">About our ads</a>
+
