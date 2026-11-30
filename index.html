@@ -48,6 +48,7 @@ img {
     font-weight: 600;
     border-radius: 0;
     border: none;
+    transition: 0.3s;
 }
 
 .btn-ms:hover {
@@ -91,6 +92,7 @@ img {
     color: #262626;
     font-size: 13px;
     padding: 10px 12px !important;
+    transition: 0.3s;
 }
 
 .navbar-nav .nav-link:hover {
@@ -108,7 +110,6 @@ img {
     text-decoration: underline;
 }
 
-
 .hero-section {
     position: relative;
     overflow: hidden;
@@ -125,6 +126,8 @@ img {
     height: 480px;
     object-fit: cover;
     object-position: center;
+    display: block;
+    
 }
 
 .hero-content {
@@ -158,27 +161,30 @@ img {
     padding: 45px 10px;
     background: white;
 }
+.quick-links .container{
+    max-width: 850px;
+}
 
 .quick-link-item {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 18px;
-    padding: 15px;
+    gap: 12px;
+    padding: 15px 10px;
 }
 
 .quick-link-item i {
-    font-size: 40px;
+    font-size: 35px;
     color: #004578;
 }
 
 .quick-link-item a {
     color: #24436c;
-    font-size: 22px;
-    font-weight: 500;
+    font-size: 20px;
+    font-weight: 600;
     text-decoration: underline;
-    text-underline-offset: 7px;
+    text-underline-offset: 6px;
     text-decoration-thickness: 2px;
 }
 
@@ -272,14 +278,14 @@ img {
 
 .business-section {
     background: #dceff8;
-    padding: 30px 0 45px;
+    padding: 45px 0;
 }
 
 .business-title {
     font-size: 32px;
     font-weight: 600;
     color: #171717;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 .business-section .row {
@@ -292,14 +298,16 @@ img {
 
 .business-card {
     background: white;
-    border-radius: 30px;
-    padding: 12px;
+    border-radius: 20px;
+    padding: 14px;
     width: 100%;
-    height: 560px;
     display: flex;
     flex-direction: column;
     transition: 0.3s;
+    height: auto;
+    min-height: 0;
 }
+
 
 .business-card:hover {
     transform: translateY(-3px);
@@ -308,31 +316,31 @@ img {
 
 .business-card img {
     width: 100%;
-    height: 180px;
-    min-height: 180px;
+    height: 190px;
+    min-height: 190px;
     object-fit: cover;
-    border-radius: 23px;
+    border-radius: 16px;
     background: #f1f1f1;
 }
 
 .business-content {
-    padding: 25px 20px 20px;
+    padding: 15px 16px 16px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
 }
 
 .business-content h3 {
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 600;
     color: #080808;
     line-height: 1.4;
-    min-height: 59px;
-    margin-bottom: 18px;
+    min-height: 56px;
+    margin-bottom: 14px;
 }
 
 .business-content p {
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 400;
     color: #171717;
     line-height: 1.6;
@@ -345,15 +353,15 @@ img {
     justify-content: center;
     width: fit-content;
     max-width: 100%;
-    min-height: 52px;
+    min-height: 46px;
     background: #0078d4;
     color: white;
-    padding: 12px 20px;
-    font-size: 16px;
+    padding: 11px 20px;
+    font-size: 15px;
     font-weight: 600;
     text-align: center;
-    border-radius: 12px;
-    margin-top: auto;
+    border-radius: 10px;
+    margin-top: 0;
     transition: 0.3s;
 }
 
@@ -361,6 +369,9 @@ img {
     background: #005a9e;
     color: white;
 }
+
+
+
 
 .edge-banner {
     margin: 50px auto;
@@ -387,19 +398,23 @@ img {
 
 .social-section {
     padding: 30px 0;
+    text-align: center;
     
 }
 
 .social-section span {
     margin-right: 20px;
-    font-size: 16px;
+    font-size: 14px;
+    font-weight: 600;
     
 }
 
 .social-section a {
-    font-size: 22px;
+    display: inline-block;
+    font-size: 28px;
     margin-right: 15px;
     color: #333;
+    text-decoration: none;
 }
 
 .social-section a:hover {
@@ -552,36 +567,69 @@ img {
     margin-bottom: 10px;
 }
 
+@media(max-width: 991px) {
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .navbar > .container-fluid {
+        flex-wrap: wrap;
+    }
+
+    #mainNavbar {
+        display: none !important;
+        flex-basis: 100%;
+        padding: 15px 0 5px;
+    }
+
+    #navToggle:checked ~ #mainNavbar {
+        display: block !important;
+    }
+
+    .nav-icons {
+        margin-top: 14px;
+        flex-wrap: wrap;
+    }
+
+}
 
 @media(max-width: 767px) {
 
-    .top-banner {
-        font-size: 12px;
-    }
-
     .hero-section .carousel-item {
         height: auto;
-        display: flex;
-        flex-direction: column;
     }
 
     .hero-section .carousel-item img {
-        height: 260px;
-    }
-
-    .hero-content {
-        position: static;
-        transform: none;
         width: 100%;
-        padding: 25px;
+        height: auto;
+        object-fit: contain;
+        object-position: center;
+        display: block;
     }
 
-    .hero-content h1 {
-        font-size: 27px;
+    .hero-section .carousel-indicators {
+        margin-bottom: 8px;
     }
 
-    .section-title {
-        font-size: 25px;
+    .quick-links .container {
+    max-width: 100%;
+}
+
+.quick-link-item a {
+    font-size: 16px;
+}
+
+.quick-link-item i {
+    font-size: 30px;
+}
+    .business-card {
+        height: auto;
+        min-height: 490px;
+    }
+
+    .business-content h3 {
+        min-height: auto;
     }
 
     .surface-box img {
@@ -594,6 +642,10 @@ img {
 
     .surface-content h2 {
         font-size: 27px;
+    }
+    .business-card{
+        min-height: auto;
+        height: auto;
     }
 
     .edge-banner {
@@ -620,28 +672,44 @@ img {
     }
 
     .chat-support {
-        width: 220px;
-        height: 90px;
+        width: 180px;
+        height: 70px;
         gap: 15px;
     }
 
     .chat-avatar {
-        width: 55px;
-        height: 55px;
+        width: 45px;
+        height: 45px;
     }
 
     .chat-text h5 {
-        font-size: 17px;
+        font-size: 15px;
     }
 
     .back-top {
-        bottom: 115px;
-        font-size: 15px;
-        padding: 12px 16px;
+        bottom: 100px;
+        font-size: 14px;
+        padding: 10px 14px;
     }
 
 }
 
+@media(max-width: 400px) {
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .business-btn {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+
+    .quick-link-item a {
+        font-size: 14px;
+    }
+
+}
 
 
 </style>
@@ -653,7 +721,7 @@ img {
 
 <!-- NAVBAR -->
 
-<nav class="navbar navbar-expand-lg sticky-top border-bottom">
+<nav class="navbar navbar-expand-lg  border-bottom">
 
 <div class="container-fluid px-lg-5">
 
